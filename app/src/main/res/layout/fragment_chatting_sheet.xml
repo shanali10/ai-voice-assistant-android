@@ -1,0 +1,276 @@
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fitsSystemWindows="true"
+    tools:context=".Fragments.ChattingSheetFragment">
+
+    <View
+        android:id="@+id/view"
+        android:layout_width="@dimen/_30sdp"
+        android:layout_height="@dimen/_2sdp"
+        android:layout_marginTop="@dimen/_8sdp"
+        android:background="@drawable/view_bg"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <com.airbnb.lottie.LottieAnimationView
+        android:id="@+id/loadingAnimation"
+        android:layout_width="@dimen/_97sdp"
+        android:layout_height="@dimen/_97sdp"
+        android:visibility="invisible"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:lottie_autoPlay="true"
+        app:lottie_loop="true"
+        app:lottie_rawRes="@raw/loading_line_animation" />
+
+    <TextView
+        android:id="@+id/listeningText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/actor"
+        android:text="How can I help you?"
+        android:textColor="@color/tintColor"
+        android:textSize="@dimen/_16sdp"
+        android:textStyle="bold"
+        android:visibility="visible"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.5"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="@+id/loadingAnimation" />
+
+
+    <com.airbnb.lottie.LottieAnimationView
+        android:id="@+id/rateAnimation"
+        android:layout_width="@dimen/_195sdp"
+        android:layout_height="@dimen/_195sdp"
+        android:layout_marginTop="@dimen/_15sdp"
+        android:visibility="invisible"
+        app:layout_constraintBottom_toBottomOf="@+id/mainConstraint"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/view"
+        app:lottie_autoPlay="true"
+        app:lottie_loop="true"
+        app:lottie_rawRes="@raw/rate_us_animation" />
+
+    <Button
+        android:id="@+id/rateUsBtn"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/_15sdp"
+        android:layout_marginTop="@dimen/_12sdp"
+        android:layout_marginEnd="@dimen/_15sdp"
+        android:backgroundTint="#0A209F"
+        android:fontFamily="@font/acme"
+        android:text="Rate Us to Continue Chat ❤⭐❤"
+        android:textColor="@color/white"
+        android:textSize="@dimen/_13sdp"
+        android:visibility="invisible"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/rateAnimation" />
+
+    <ImageView
+        android:id="@+id/micIcon"
+        android:layout_width="@dimen/_40sdp"
+        android:layout_height="@dimen/_40sdp"
+        android:src="@drawable/mic_icon"
+        android:visibility="visible"
+        app:layout_constraintBottom_toBottomOf="@+id/loadingAnimation"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="@+id/loadingAnimation" />
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/mainConstraint"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginTop="@dimen/_23sdp"
+        android:layout_marginBottom="@dimen/_110sdp"
+        android:visibility="visible"
+        app:layout_constraintBottom_toTopOf="@+id/loadingAnimation"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/view">
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/chattingRecycler"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="1.0"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintVertical_bias="0.0" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <com.airbnb.lottie.LottieAnimationView
+        android:id="@+id/swipeUpAnimation"
+        android:layout_width="@dimen/_195sdp"
+        android:layout_height="@dimen/_195sdp"
+        android:visibility="invisible"
+        app:layout_constraintBottom_toBottomOf="@+id/mainConstraint"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:lottie_autoPlay="true"
+        app:lottie_loop="true"
+        app:lottie_rawRes="@raw/swipe_up_animation" />
+
+    <TextView
+        android:id="@+id/languageText"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/_8sdp"
+        android:layout_marginEnd="@dimen/_4sdp"
+        android:layout_marginBottom="@dimen/_1sdp"
+        android:fontFamily="@font/actor"
+        android:text="English (US)"
+        android:textColor="#008A06"
+        android:textSize="@dimen/_11sdp"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toStartOf="@+id/loadingAnimation"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="@+id/loadingAnimation"
+        tools:ignore="TextSizeCheck" />
+
+    <View
+        android:id="@+id/view3"
+        android:layout_width="0dp"
+        android:layout_height="1dp"
+        android:layout_marginTop="2dp"
+        android:background="#000000"
+        android:visibility="invisible"
+        app:layout_constraintEnd_toEndOf="@+id/languageText"
+        app:layout_constraintStart_toStartOf="@+id/languageText"
+        app:layout_constraintTop_toBottomOf="@+id/languageText" />
+
+    <View
+        android:id="@+id/view5"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginBottom="@dimen/_23sdp"
+        app:layout_constraintBottom_toTopOf="@+id/loadingAnimation"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.5"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <TextView
+        android:id="@+id/inputTypeText"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="@dimen/_4sdp"
+        android:layout_marginRight="@dimen/_8sdp"
+        android:layout_marginBottom="@dimen/_1sdp"
+        android:fontFamily="@font/actor"
+        android:gravity="right"
+        android:text="Manual Input"
+        android:textColor="#008A06"
+        android:textSize="@dimen/_11sdp"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toBottomOf="@+id/loadingAnimation"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@+id/loadingAnimation"
+        app:layout_constraintTop_toTopOf="@+id/loadingAnimation"
+        tools:ignore="TextSizeCheck" />
+
+
+
+    <com.airbnb.lottie.LottieAnimationView
+        android:id="@+id/adAnimation"
+        android:layout_width="@dimen/_195sdp"
+        android:layout_height="@dimen/_195sdp"
+        android:layout_marginTop="@dimen/_15sdp"
+        android:visibility="gone"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/view"
+        app:lottie_autoPlay="true"
+        app:lottie_loop="true"
+        app:lottie_rawRes="@raw/ad_animation" />
+
+    <Button
+        android:id="@+id/watchAdBtn"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/_13sdp"
+        android:layout_marginEnd="@dimen/_13sdp"
+        android:backgroundTint="#0A209F"
+        android:fontFamily="@font/acme"
+        android:text="Watch Ad to Continue Chat  🔴"
+        android:textColor="@color/white"
+        android:textSize="@dimen/_12sdp"
+        android:visibility="gone"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/adAnimation"
+        tools:ignore="TextSizeCheck" />
+
+    <TextView
+        android:id="@+id/orText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/_12sdp"
+        android:fontFamily="@font/archivo_black"
+        android:text="OR"
+        android:textSize="@dimen/_13sdp"
+        android:visibility="gone"
+        app:layout_constraintEnd_toEndOf="@+id/watchAdBtn"
+        app:layout_constraintStart_toStartOf="@+id/watchAdBtn"
+        app:layout_constraintTop_toBottomOf="@+id/watchAdBtn" />
+
+    <Button
+        android:id="@+id/becomePremiumBtn"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/_13sdp"
+        android:layout_marginTop="@dimen/_12sdp"
+        android:layout_marginEnd="@dimen/_13sdp"
+        android:backgroundTint="#0A209F"
+        android:fontFamily="@font/acme"
+        android:text="Remove Ads + More for Just $5.99  🔴"
+        android:textColor="@color/white"
+        android:textSize="@dimen/_12sdp"
+        android:visibility="gone"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/orText"
+        tools:ignore="TextSizeCheck" />
+
+    <TextView
+        android:id="@+id/wordsLimitText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/_8sdp"
+        android:layout_marginEnd="@dimen/_8sdp"
+        android:layout_marginBottom="@dimen/_5sdp"
+        android:fontFamily="@font/actor"
+        android:gravity="center"
+        android:text="Max. 100 words/response in free mode (Click to Increase UpTo 4000)"
+        android:textColor="@color/discountColor"
+        android:textSize="@dimen/_9sdp"
+        app:layout_constraintBottom_toBottomOf="@+id/loadingAnimation"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        tools:ignore="TextSizeCheck" />
+
+    <View
+        android:id="@+id/wordsLimitView"
+        android:layout_width="0dp"
+        android:layout_height="@dimen/_1sdp"
+        android:layout_marginTop="@dimen/_1sdp"
+        android:background="@color/discountColor"
+        app:layout_constraintEnd_toEndOf="@+id/wordsLimitText"
+        app:layout_constraintStart_toStartOf="@+id/wordsLimitText"
+        app:layout_constraintTop_toBottomOf="@+id/wordsLimitText" />
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

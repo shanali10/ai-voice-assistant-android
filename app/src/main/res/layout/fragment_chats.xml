@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/cryptoBg"
+    tools:context=".Fragments.ChatsFragment">
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/chatsRecycler"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginTop="@dimen/_4sdp"
+        android:background="@color/cryptoBg"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.5"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/chatNameEditText" />
+
+    <ImageView
+        android:id="@+id/chatFileImg"
+        android:layout_width="@dimen/_35sdp"
+        android:layout_height="@dimen/_38sdp"
+        android:src="@drawable/chat_icon"
+        android:visibility="visible"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:tint="@color/tintColor" />
+
+    <TextView
+        android:id="@+id/createNewChat"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/_4sdp"
+        android:fontFamily="@font/copse"
+        android:text="Create Your First Chat"
+        android:textColor="@color/textColor"
+        android:textSize="@dimen/_12sdp"
+        android:visibility="visible"
+        app:layout_constraintEnd_toEndOf="@+id/chatFileImg"
+        app:layout_constraintStart_toStartOf="@+id/chatFileImg"
+        app:layout_constraintTop_toBottomOf="@+id/chatFileImg"
+        tools:ignore="TextSizeCheck" />
+
+    <ImageView
+        android:id="@+id/addImg"
+        android:layout_width="@dimen/_18sdp"
+        android:layout_height="@dimen/_18sdp"
+        android:layout_marginStart="@dimen/_4sdp"
+        android:src="@drawable/add_icon"
+        android:visibility="visible"
+        app:layout_constraintBottom_toBottomOf="@+id/createNewChat"
+        app:layout_constraintStart_toEndOf="@+id/createNewChat"
+        app:layout_constraintTop_toTopOf="@+id/createNewChat"
+        app:tint="@color/tintColor" />
+
+    <EditText
+        android:id="@+id/chatNameEditText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/_12sdp"
+        android:layout_marginTop="@dimen/_4sdp"
+        android:background="@drawable/edit_text_bg"
+        android:ems="10"
+        android:fontFamily="@font/copse"
+        android:hint="write chat name..."
+        android:inputType="textPersonName"
+        android:maxLength="20"
+        android:minHeight="48dp"
+        android:padding="@dimen/_7sdp"
+        android:textColor="@color/textColor"
+        android:textColorHint="@color/hintColor"
+        android:textSize="@dimen/_12sdp"
+        android:visibility="invisible"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <Button
+        android:id="@+id/createChatBtn"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/_4sdp"
+        android:fontFamily="@font/armata"
+        android:text="Create"
+        android:textAllCaps="false"
+        android:textSize="@dimen/_11sdp"
+        android:visibility="invisible"
+        app:cornerRadius="@dimen/_5sdp"
+        app:layout_constraintBottom_toBottomOf="@+id/chatNameEditText"
+        app:layout_constraintStart_toEndOf="@+id/chatNameEditText"
+        app:layout_constraintTop_toTopOf="@+id/chatNameEditText" />
+
+    <TextView
+        android:id="@+id/createNewText2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginEnd="@dimen/_40sdp"
+        android:fontFamily="@font/copse"
+        android:text="Create New Chat"
+        android:textColor="@color/textColor"
+        android:textSize="@dimen/_12sdp"
+        android:visibility="invisible"
+        app:layout_constraintBottom_toBottomOf="@+id/createChatBtn"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="@+id/createChatBtn" />
+
+    <ImageView
+        android:id="@+id/addImg2"
+        android:layout_width="@dimen/_18sdp"
+        android:layout_height="@dimen/_18sdp"
+        android:layout_marginStart="@dimen/_4sdp"
+        android:src="@drawable/add_icon"
+        android:visibility="invisible"
+        app:layout_constraintBottom_toBottomOf="@+id/createNewText2"
+        app:layout_constraintStart_toEndOf="@+id/createNewText2"
+        app:layout_constraintTop_toTopOf="@+id/createNewText2"
+        app:tint="@color/tintColor" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

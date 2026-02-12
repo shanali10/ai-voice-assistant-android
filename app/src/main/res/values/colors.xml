@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="purple_200">#BF7303</color>
+    <color name="purple_500">#BF7303</color>
+    <color name="purple_700">#BF7303</color>
+    <color name="teal_200">#BF7303</color>
+    <color name="teal_700">#BF7303</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <color name="activityBg">#fff</color>
+    <color name="textColor">#000</color>
+    <color name="tintColor">#016DC3</color>
+    <color name="hintColor">#3D3838</color>
+    <color name="userInputBg">#F7F7F8</color>
+    <color name="aiResponse">#EBFAEB</color>
+    <color name="splashPremiumBg">#EBFAEB</color>
+    <color name="premiumBg">#F2DFD2</color>
+    <color name="unSelected">#756A6A</color>
+    <color name="discountColor">#FF0000</color>
+    <color name="cryptoBg">#F5F6F9</color>
+
+
+    <!--    huawei iap colors-->
+
+
+    <!-- 100% -->
+    <color name="text_color1">#FF000000</color>
+    <!-- 50% -->
+    <color name="text_color2">#80000000</color>
+    <!-- 30% -->
+    <color name="text_color3">#4C000000</color>
+
+    <!-- region color -->
+    <color name="red">#FF0000</color>
+    <color name="blue">#0000FF</color>
+    <color name="yellow">#EEEE00</color>
+    <color name="orange">#FF7F00</color>
+
+    <color name="text_black_75">#C0000000</color>
+    <!-- 3% black -->
+    <color name="black_03">#07000000</color>
+
+    <!-- loading color, waiting lottery start -->
+    <color name="triangle">#aa72d572</color>
+    <color name="circle">#aa738ffe</color>
+    <color name="rect">#aae84e40</color>
+    <color name="view_bg">#00000000</color>
+    <color name="shadow">#25808080</color>
+    <color name="dialog_bg">#f5f5f5</color>
+    <color name="red_circle">#aae84e40</color>
+    <color name="blue_circle">#aa738ffe</color>
+</resources>

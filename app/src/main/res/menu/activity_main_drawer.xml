@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    tools:showIn="navigation_view">
+
+    <group android:checkableBehavior="single">
+        <item
+            android:id="@+id/home"
+            android:icon="@drawable/chat_icon"
+            android:title="@string/menu_home" />
+<!--        <item-->
+<!--            android:id="@+id/credits"-->
+<!--            android:icon="@drawable/credits_icon"-->
+<!--            android:title="@string/buy_dall_e_3_credits" />-->
+        <item
+            android:id="@+id/insta"
+            android:icon="@drawable/instagram"
+            android:title="@string/developer_instagram" />
+        <item
+            android:id="@+id/settings"
+            android:icon="@drawable/settings_icon_new"
+            android:title="@string/settings_amp_faqs" />
+        <item
+            android:id="@+id/share"
+            android:icon="@drawable/share_icon"
+            android:title="@string/share_app" />
+        <item
+            android:id="@+id/rateus"
+            android:icon="@drawable/rate_us_icon"
+            android:title="@string/rate_us" />
+        <item
+            android:id="@+id/update"
+            android:icon="@drawable/update_icon"
+            android:title="@string/update_app" />
+        <item
+            android:id="@+id/contact"
+            android:icon="@drawable/contact_us_icon"
+            android:title="@string/contact_us" />
+        <item
+            android:id="@+id/privacy_policy"
+            android:icon="@drawable/privacy_policy_icon"
+            android:title="@string/privacy_policy" />
+    </group>
+
+    <item android:title="@string/become_premium_for_just_5_99">
+        <menu>
+            <item
+                android:id="@+id/premium"
+                android:icon="@drawable/premium_icons"
+                android:title="@string/premium_version" />
+        </menu>
+    </item>
+
+</menu>
